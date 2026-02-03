@@ -8,6 +8,9 @@
 
 **ASCII CS Agent** is a locally-hosted tool that uses Large Language Models (LLMs) to visualize abstract Computer Science topics directly in your browser or terminal. It leverages [Ollama](https://ollama.com/) to run models like Gemma 3 entirely on your machine, ensuring privacy and zero querying costs.
 
+<img width="1589" height="995" alt="screencapture-localhost-3000-2026-02-04-00_11_31" src="https://github.com/user-attachments/assets/8d73c204-a2ba-4ab2-9214-df53eae757d2" />
+
+
 ## 🚀 Features
 
 -   **Multi-Stage AI Pipeline**: Uses a robust Normalize -> Classify -> Plan -> Generate workflow to ensure high-quality outputs.

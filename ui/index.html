@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ASCII CS Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="terminal-container">
+        <header>
+            <h1>> ASCII CS Visualizer_</h1>
+            <div class="status-bar">
+                <span id="connection-status">Online</span>
+                <select id="model-select">
+                    <option value="" disabled selected>Select Model...</option>
+                </select>
+            </div>
+        </header>
+
+        <main>
+            <div class="output-area" id="output-area">
+                <div class="welcome-msg">
+                    Welcome to the ASCII CS Visualization Agent.
+                    Enter a Computer Science topic below.
+                    Supported: Data Structures, Algorithms, Systems.
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="input-line">
+                <span class="prompt-char">$</span>
+                <input type="text" id="query-input" placeholder="e.g., binary tree example" autocomplete="off"
+                    autofocus>
+                <button id="gen-btn">EXECUTE</button>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
